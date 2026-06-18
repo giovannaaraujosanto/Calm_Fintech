@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CALM - Dashboard Financeiro</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="bg-white shadow-sm">
+    <div class="container-custom flex justify-between items-center py-5">
+
+        <div>
+            <h1 class="logo">CALM</h1>
+            <p class="text-gray-500 text-sm">
+                Controle financeiro sem estresse
+            </p>
+        </div>
+
+        <div class="user-avatar">
+            G
+        </div>
+
+    </div>
+</header>
+
+<main class="container-custom py-8">
+
+    <section class="mb-8">
+        <h2 class="text-3xl font-bold text-gray-800">
+            Olá, Giovanna 👋
+        </h2>
+
+        <p class="text-gray-500 mt-2">
+            Seu dinheiro em equilíbrio.
+        </p>
+    </section>
+
+    <section class="main-balance mb-8">
+
+        <p class="uppercase tracking-wider">
+            Saldo disponível
+        </p>
+
+        <h2 class="balance-value">
+            R$ 5.420,00
+        </h2>
+
+        <span>
+            Atualizado hoje
+        </span>
+
+    </section>
+
+    <section class="grid md:grid-cols-2 gap-6 mb-8">
+
+        <div class="card">
+            <h3 class="card-title">
+                Receitas
+            </h3>
+
+            <p class="income">
+                + R$ 7.800,00
+            </p>
+        </div>
+
+        <div class="card">
+            <h3 class="card-title">
+                Despesas
+            </h3>
+
+            <p class="expense">
+                - R$ 2.380,00
+            </p>
+        </div>
+
+    </section>
+
+    <section class="card mb-8">
+
+        <h3 class="card-title mb-3">
+            Meta Financeira
+        </h3>
+
+        <p class="text-gray-600">
+            Notebook Gamer
+        </p>
+
+        <div class="progress-bar mt-4">
+            <div class="progress"></div>
+        </div>
+
+        <p class="text-sm text-gray-500 mt-2">
+            80% concluído
+        </p>
+
+    </section>
+
+    <section class="card">
+
+        <h3 class="card-title mb-4">
+            Últimas movimentações
+        </h3>
+
+        <div class="transaction">
+            <span>Mercado</span>
+            <span class="expense">- R$ 180,00</span>
+        </div>
+
+        <div class="transaction">
+            <span>Freelance</span>
+            <span class="income">+ R$ 500,00</span>
+        </div>
+
+        <div class="transaction">
+            <span>Streaming</span>
+            <span class="expense">- R$ 39,90</span>
+        </div>
+
+    </section>
+
+    <div class="text-center mt-8">
+
+        <button class="btn-primary">
+            + Adicionar gasto
+        </button>
+
+    </div>
+
+</main>
+
+</body>
+</html>
